@@ -1,6 +1,4 @@
-# Getting Started
-
-## GTA III
+# GTA III
 
 GTA III is considered a Gen1 game and the easiest to setup.
 
@@ -69,7 +67,7 @@ RISE.wav   │ Rise FM
 
 
 
-## GTA Vice City
+# GTA Vice City
 
 GTA Vice City is considered a Gen1 game but requires other tools in order to setup.
 
