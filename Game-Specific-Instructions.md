@@ -59,7 +59,7 @@ RISE.wav   │ Rise FM
 │   └── logo.{image}
 ```
 
-- Copy your {Games_Folder} to your Android device, and you're ready to listen to GTA III stations through GTRadio!
+- Copy your `{Games_Folder}` to your Android device, and you're ready to listen to GTA III stations through GTRadio!
 
 
 
@@ -131,5 +131,166 @@ WILD.adf     │ Wildstyle
 │   └── logo.{image}
 ```
 
-- Copy your {Games_Folder} to your Android device, and you're ready to listen to GTA Vice City stations through GTRadio!
+- Copy your `{Games_Folder}` to your Android device, and you're ready to listen to GTA Vice City stations through GTRadio!
 
+
+***
+
+
+# GTA San Andreas
+San Andreas is considered a Gen2 game, and is more complex to setup with more files and special tools needed.
+
+**Remember**: You must own these games to get the audio files from them.
+
+### Basics
+- First, if you don't already have a parent folder to house these station groups (games), make one.
+- We'll call this `{Games_Folder}`
+- Inside of your `{Games_Folder}` we need to create a new station group folder for GTA San Andreas.
+- So our current directory setup should look like this:
+```
+📁 {Games_Folder}
+├──📁 GTA San Andreas
+```
+- Now, let's add the required `stationGroupInfo.json` file to `{Games_Folder}\GTA San Andreas` filled out with the following values:
+```
+{
+  "generation": 2,
+  "name": "GTA San Andreas"
+}
+```
+- Next, create or obtain a logo image file for the station group/game. This should probably be a GTA San Andreas logo or icon. Then add this to `{Games_Folder}\GTA San Andreas` as well.
+- Now our directory setup should look like this:
+```
+📁 {Games_Folder}
+├──📁 GTA San Andreas
+│   ├── stationGroupInfo.json
+│   └── logo.{image}
+```
+
+### Adding Stations
+- Start by locating your game install directory. For Steam, this is often `{steam_library_location}\steamapps\common\Grand Theft Auto San Andreas`. We are going to refer to this as `{GTASA_Install_Dir}`
+- Next identify the `{GTASA_Install_Dir}}\audio\streams` folder.
+- In this folder, the table below indicates which files correspond to which audio data and stations:
+```
+File Name  │  Station
+───────────│──────────
+ADVERTS    │ Adverts*
+BEATS      │ Beats
+CH         │ Playback FM
+CO         │ KROSE
+CR         │ K-DST
+DS         │ Bounce FM
+HC         │ SFUR
+MH         │ Radio Los Santos
+MR         │ Radio X
+NJ         │ CSR
+RE         │ K-JAH
+RG         │ Master Sounds
+TK         │ WCTR
+
+*Adverts isn't a full station, but we will need to give it a separate folder
+```
+- For each of these files, create a new directory inside `{Games_Folder}\GTA San Andreas` with the name of the station as the folder name.
+  - Don't forget to give Adverts its own folder with the name `Adverts`. 
+- Use a tool like [radio-free-san-andreas](https://github.com/creideiki/radio-free-san-andreas) to extract the archived files from a corresponding file in the list.
+   - Using radio-free-san-andreas requires you to compile the tool itself. On Windows this is easiest using WSL then runnning the commands in the `bootstrap` file of the repository.
+- Organize the resulting audio files of the corresponding station in the new directory following a structure resembling below:
+  - The Adverts folder should just have all files unorganized in the directory
+```
+├──📁 {Station_Name_1}
+│   ├──📁 Announcer
+│   │   ├── {any_file_name}.{audio}
+│   │   └── ...
+│   ├──📁 DJ Chatter
+│   │   ├──📁 Evening
+│   │   │   ├── {any_file_name}.{audio}
+│   │   │   └── ...
+│   │   ├──📁 Morning
+│   │   │   ├── {any_file_name}.{audio}
+│   │   │   └── ...
+│   │   ├──📁 Night
+│   │   │   ├── {any_file_name}.{audio}
+│   │   │   └── ...
+│   │   ├──📁 Other
+│   │   │   ├── {any_file_name}.{audio}
+│   │   │   └── ...
+│   │   ├──📁 Weather
+│   │   │   ├──📁 Fog
+│   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   └── ...
+│   │   │   ├──📁 Rain
+│   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   └── ...
+│   │   │   ├──📁 Storm
+│   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   └── ...
+│   │   └   └──📁 Sun
+│   │           ├── {any_file_name}.{audio}
+│   │           └── ...
+│   │   
+│   ├──📁 Songs
+│   │   ├──📁 Song 1
+│   │   │   ├── {song_name1} (Intro).{audio}
+│   │   │   ├── {song_name1}.{audio}
+│   │   │   ├── {song_name1} (Outro).{audio}
+│   │   │   ├── {song_name1} (Outro DJ {X}).{audio}
+│   │   │   ├── {song_name1} (Intro DJ {X}).{audio}
+│   │   │   └── ... (any further DJ intro and outro files)
+│   │   └── ... (repeat for other songs)
+│   └── logo.{image}
+```
+- Our final folder structure should look something like this:
+```
+📁 {Games_Folder}
+├──📁 GTA III
+│   └── ...
+├──📁 GTA Vice City
+│   └── ...
+├──📁 GTA San Andreas
+│   ├──📁 Adverts
+│   ├──📁 Bounce FM
+│   │   ├──📁 Announcer
+│   │   │   ├── {any_file_name}.{audio}
+│   │   │   └── ...
+│   │   ├──📁 DJ Chatter
+│   │   │   ├──📁 Evening
+│   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   └── ...
+│   │   │   ├──📁 Morning
+│   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   └── ...
+│   │   │   ├──📁 Night
+│   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   └── ...
+│   │   │   ├──📁 Other
+│   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   └── ...
+│   │   │   ├──📁 Weather
+│   │   │   │   ├──📁 Fog
+│   │   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   │   └── ...
+│   │   │   │   ├──📁 Rain
+│   │   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   │   └── ...
+│   │   │   │   ├──📁 Storm
+│   │   │   │   │   ├── {any_file_name}.{audio}
+│   │   │   │   │   └── ...
+│   │   │   └   └──📁 Sun
+│   │   │           ├── {any_file_name}.{audio}
+│   │   │           └── ...
+│   │   │   
+│   │   ├──📁 Songs
+│   │   │   ├──📁 Between The Sheets
+│   │   │   │   ├── {song_name1} (Intro).{audio}
+│   │   │   │   ├── {song_name1}.{audio}
+│   │   │   │   ├── {song_name1} (Outro).{audio}
+│   │   │   │   ├── {song_name1} (Outro DJ {X}).{audio}
+│   │   │   │   ├── {song_name1} (Intro DJ {X}).{audio}
+│   │   │   │   └── ... (any further DJ intro and outro files)
+│   │   │   └── ... (repeat for any other songs)
+│   │   └── logo.{image}
+│   ├── stationGroupInfo.json
+│   └── logo.{image}
+```
+
+- Copy your `{Games_Folder}` to your Android device, and you're ready to listen to GTA San Andreas stations through GTRadio!
