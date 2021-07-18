@@ -71,7 +71,7 @@ RISE.wav   │ Rise FM
 
 ## GTA Vice City
 
-GTA Vice City is considered a Gen1 game but requires other tools in order to setup/
+GTA Vice City is considered a Gen1 game but requires other tools in order to setup.
 
 **Remember**: You must own these games to get the audio files from them.
 
