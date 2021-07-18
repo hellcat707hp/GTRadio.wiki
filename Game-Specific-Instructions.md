@@ -117,9 +117,9 @@ VROCK.adf    │ V-Rock
 WAVE.adf     │ Wave 103
 WILD.adf     │ Wildstyle
 ```
-- For each of the files, create a new directory inside `{Games_Folder}\GTA III` with the name of the station as the folder name.
-- Use a tool like [adf2mp3](https://github.com/Codeuctivity/adf2mp3) to convert the .adf file of a station into playable media files like MP3s.
-- Add the resulting MP3 file of the corresponding station to the new directory, as well as a logo image file for that station, then rinse and repeat for the remaining stations.
+- For each of the files, create a new directory inside `{Games_Folder}\GTA Vice City` with the name of the station as the folder name.
+- Use a tool like [adf2mp3](https://github.com/Codeuctivity/adf2mp3) to convert the .adf file of a station into a playable media file like an MP3.
+- Add the resulting MP3 (or other) file of the corresponding station to the new directory, as well as a logo image file for that station, then rinse and repeat for the remaining stations.
 - Our final folder structure should look something like this:
 ```
 📁 {Games_Folder}
@@ -189,14 +189,14 @@ RE         │ K-JAH
 RG         │ Master Sounds
 TK         │ WCTR
 
-*Adverts isn't a full station, but we will need to give it a separate folder
+*Adverts isn't a full station, but we will need to extract it and give it its own folder.
 ```
 - For each of these files, create a new directory inside `{Games_Folder}\GTA San Andreas` with the name of the station as the folder name.
   - Don't forget to give Adverts its own folder with the name `Adverts`. 
 - Use a tool like [radio-free-san-andreas](https://github.com/creideiki/radio-free-san-andreas) to extract the archived files from a corresponding file in the list.
-   - Using radio-free-san-andreas requires you to compile the tool itself. On Windows this is easiest using WSL then runnning the commands in the `bootstrap` file of the repository.
+   - Using radio-free-san-andreas requires you to compile the tool itself. On Windows this is easiest using WSL then runnning the commands in the `bootstrap` file of the repository to compile it.
 - Organize the resulting audio files of the corresponding station in the new directory following a structure resembling below:
-  - The Adverts folder should just have all files unorganized in the directory
+  - The Adverts folder should just have all files in the directory, no organization necessary.
 ```
 ├──📁 {Station_Name_1}
 │   ├──📁 Announcer
@@ -290,6 +290,7 @@ TK         │ WCTR
 │   │   │   │   └── ... (any further DJ intro and outro files)
 │   │   │   └── ... (repeat for any other songs)
 │   │   └── logo.{image}
+│   ├──📁 ... (repeat for other stations)
 │   ├── stationGroupInfo.json
 │   └── logo.{image}
 ```
@@ -302,4 +303,4 @@ TK         │ WCTR
 
 
 # GTA IV
-> Instructions coming.
+> Instructions coming. 
