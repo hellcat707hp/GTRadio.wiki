@@ -1,3 +1,10 @@
+# Getting Started
+These instructions may make more sense with some context. See the [structure overview page](https://github.com/hellcat707hp/GTRadio/wiki/Audio-File-Folder-Structure-Overview) if things aren't making sense.
+
+# Parent Folder
+- First, if you don't already have a parent folder to house these station groups (games), make one.
+- We'll call this `{Games_Folder}`
+
 # GTA III
 
 GTA III is considered a Gen1 game and the easiest to setup.
@@ -5,9 +12,7 @@ GTA III is considered a Gen1 game and the easiest to setup.
 **Remember**: You must own these games to get the audio files from them.
 
 ### Basics
-- First, if you don't already have a parent folder to house these station groups (games), make one.
-- We'll call this `{Games_Folder}`
-- Inside of your `{Games_Folder}` we need to create a new station group folder for GTA III.
+- Inside of your [`{Games_Folder}`](#parent-folder) we need to create a new station group folder for GTA III.
 - So our current directory setup should look like this:
 ```
 📁 {Games_Folder}
@@ -74,9 +79,7 @@ GTA Vice City is considered a Gen1 game but requires other tools in order to set
 **Remember**: You must own these games to get the audio files from them.
 
 ### Basics
-- First, if you don't already have a parent folder to house these station groups (games), make one.
-- We'll call this `{Games_Folder}`
-- Inside of your `{Games_Folder}` we need to create a new station group folder for GTA Vice City.
+- Inside of your [`{Games_Folder}`](#parent-folder) we need to create a new station group folder for GTA Vice City.
 - So our current directory setup should look like this:
 ```
 📁 {Games_Folder}
@@ -143,9 +146,7 @@ San Andreas is considered a Gen2 game, and is more complex to setup with more fi
 **Remember**: You must own these games to get the audio files from them.
 
 ### Basics
-- First, if you don't already have a parent folder to house these station groups (games), make one.
-- We'll call this `{Games_Folder}`
-- Inside of your `{Games_Folder}` we need to create a new station group folder for GTA San Andreas.
+- Inside of your [`{Games_Folder}`](#parent-folder) we need to create a new station group folder for GTA San Andreas.
 - So our current directory setup should look like this:
 ```
 📁 {Games_Folder}
